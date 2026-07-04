@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Incident</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚨 Report Incident</h1>
+
+<p>Report any emergency or unsafe situation.</p>
+
+<form>
+
+<input type="text" placeholder="Incident Type"><br><br>
+
+<textarea placeholder="Describe the Incident"></textarea><br><br>
+
+<button type="button"
+onclick="alert('Incident Report Submitted Successfully!')">
+Submit Report
+</button>
+
+</form>
+
+<br><br>
+
+<a href="dashboard.html">
+<button>Back to Dashboard</button>
+</a>
+
+</body>
+</html>
